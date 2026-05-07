@@ -1,0 +1,6 @@
+[submodule "Lab3"]
+	path = Lab3
+	url = https://github.com/Kencenette/Lab3.git
+[submodule "Lab2"]
+	path = Lab2
+	url = https://github.com/Kencenette/Lab2.git
